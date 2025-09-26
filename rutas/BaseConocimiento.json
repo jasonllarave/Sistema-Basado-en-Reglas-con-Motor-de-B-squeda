@@ -1,0 +1,25 @@
+
+
+{
+    "estaciones": [
+        {"id":"A", "name": "Estacion A "},
+        {"id":"B", "name": "Estacion B "},
+        {"id":"C", "name": "Estacion C "},
+        {"id":"D", "name": "Estacion D "},
+        {"id":"E", "name": "Estacion E "}
+    ],
+
+    "conexiones":[
+        {"from": "A","to": "B", "time": 5,  "line": "L1", "open": true },
+        {"from": "B","to": "C", "time": 7,  "line": "L1", "open": true },
+        {"from": "C","to": "D", "time": 10, "line": "L1", "open": true },
+        {"from": "A","to": "E", "time": 8,  "line": "L2", "open": true },
+        {"from": "E","to": "D", "time": 6,  "line": "L2", "open": true },
+        {"from": "B","to": "E", "time": 4,  "line": "transfer", "open": true }
+    ],
+    "reglas":[
+        {"type": "penalizacion_transferencia", "penalizacion": 3},
+        {"type": "cerrar_conexion", "desde": "C", "hasta": "D", "activo": false }
+    ]
+
+}
